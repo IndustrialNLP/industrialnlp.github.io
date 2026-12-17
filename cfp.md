@@ -119,6 +119,7 @@ A key audience is **industrial NLP practitioners** who deploy or evaluate genera
 
 - **[Qing Li](https://manwaner333.github.io/)** (University of Groningen) — *Keynote 1*
 - **Gerald Penn** (University of Toronto) — *Keynote 2*
+- **[Fengyu Cai](https://trumancfy.github.io/personal-site/)** (TU Darmstadt) — *Invited talk: "Revela: Dense Retriever Learning via Language Modeling"*
 
 ## Contact
 

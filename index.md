@@ -83,6 +83,7 @@ The workshop takes place on **17 October 2026, 13:30–17:00**, combining keynot
 
 - **[Qing Li](https://manwaner333.github.io/)** (University of Groningen) — *Keynote 1*
 - **Gerald Penn** (University of Toronto) — *Keynote 2*
+- **[Fengyu Cai](https://trumancfy.github.io/personal-site/)** (TU Darmstadt) — *Invited talk: "Revela: Dense Retriever Learning via Language Modeling"*
 
 ---
 
